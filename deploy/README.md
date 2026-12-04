@@ -104,7 +104,7 @@ npm run build
 El build se genera en `front/dist/front/browser`.
 
 ```powershell
-Copy-Item -Recurse -Force .\dist\front\browser\* "C:\nginx\html\reservslot\"
+scp -r .\dist\front\browser\* <usuario>@<servidor>:/var/www/reservslot/
 ```
 
 Para desarrollo: `npm start` (http://localhost:4200, requiere CORS hacia `:8080`).
