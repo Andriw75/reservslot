@@ -107,7 +107,7 @@ El build se genera en `front/dist/front/browser`.
 scp -r .\dist\front\browser\* <usuario>@<servidor>:/var/www/reservslot/
 ```
 
-Para desarrollo: `npm start` (http://localhost:4200, requiere CORS hacia `:8080`).
+Para desarrollo: `bun run start` (http://localhost:4200, requiere CORS hacia `:8080`).
 
 ---
 

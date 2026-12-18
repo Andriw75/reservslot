@@ -116,7 +116,7 @@ La API queda disponible en `http://localhost:8080` y el health check en `/health
 ```powershell
 cd front
 bun install
-npm start
+bun run start
 ```
 
 Abre `http://localhost:4200` e inicia sesión con el usuario creado en el paso 3.

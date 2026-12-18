@@ -4,7 +4,7 @@ Aplicación Angular 21 (standalone) del proyecto ReservSlot.
 
 ```bash
 bun install
-npm start
+bun run start
 ```
 
 La configuración de la API está en `src/environments/`. En desarrollo apunta a
