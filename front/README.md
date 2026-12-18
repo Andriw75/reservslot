@@ -3,7 +3,7 @@
 Aplicación Angular 21 (standalone) del proyecto ReservSlot.
 
 ```bash
-npm install
+bun install
 npm start
 ```
 

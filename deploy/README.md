@@ -35,9 +35,9 @@ export const environment = {
 };
 ```
 
-`npm run build` usa `environment.production.ts` automáticamente (ver `angular.json` → `fileReplacements`).
+`bun run build` usa `environment.production.ts` automáticamente (ver `angular.json` → `fileReplacements`).
 La SPA se publica en la raíz (`baseHref: "/"`). Si usas una subruta, compila con
-`npm run build -- --base-href /reservslot/`.
+`bun run build -- --base-href /reservslot/`.
 
 ---
 
@@ -97,8 +97,8 @@ go run ./cmd/create_user
 
 ```powershell
 cd front
-npm install
-npm run build
+bun install
+bun run build
 ```
 
 El build se genera en `front/dist/front/browser`.

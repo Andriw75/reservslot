@@ -115,7 +115,7 @@ La API queda disponible en `http://localhost:8080` y el health check en `/health
 
 ```powershell
 cd front
-npm install
+bun install
 npm start
 ```
 
